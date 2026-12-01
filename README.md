@@ -4,6 +4,12 @@
 
 ---
 
+## 实机演示
+
+[查看《异界：溯源信标》实机演示（MP4，277 MB）](https://github.com/Chan10years/Lux3d-Hackathon/releases/download/v2026.11.24-lan-demo/yijie-suoyuan-xinbiao-gameplay.mp4)
+
+评委提交版，含背景音乐和游戏音效。视频展示双机联机、角色战斗和手绘锻造流程。
+
 ## 📦 直接下载试玩版（Windows 独立双机联机包）
 
 - **Release 下载页**：[v2026.11.24-lan-demo（2026-11-24 正式录屏版）](https://github.com/Chan10years/Lux3d-Hackathon/releases/tag/v2026.11.24-lan-demo)
