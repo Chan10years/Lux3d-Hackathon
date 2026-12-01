@@ -8,6 +8,10 @@
 
 ## 实机演示
 
+https://github.com/user-attachments/assets/a1b54e43-8b15-4fde-90b7-d6f1c2cbc551
+
+39 秒看完局内手绘、3D 武器锻造与双机局域网实战。[下载完整 1080p 实机演示（MP4，42 MB）](https://github.com/Chan10years/Lux3d-Hackathon/releases/download/showcase-2026.11.29/yijie-gameplay-showcase.mp4)
+
 [查看《异界：溯源信标》实机演示（MP4，277 MB）](https://github.com/Chan10years/Lux3d-Hackathon/releases/download/v2026.11.24-lan-demo/yijie-suoyuan-xinbiao-gameplay.mp4)
 
 评委提交版，含背景音乐和游戏音效。视频展示双机联机、角色战斗和手绘锻造流程。

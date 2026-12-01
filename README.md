@@ -2,6 +2,12 @@ English | [中文](./README_ZH.md)
 
 # Yijie: Suoyuan Xinbiao (异界：溯源信标)
 
+## Gameplay preview
+
+https://github.com/user-attachments/assets/a1b54e43-8b15-4fde-90b7-d6f1c2cbc551
+
+39 seconds of in-game sketching, 3D weapon forging, and combat across two PCs on the same LAN. [Download the full 1080p showcase (MP4, 42 MB)](https://github.com/Chan10years/Lux3d-Hackathon/releases/download/showcase-2026.11.29/yijie-gameplay-showcase.mp4)
+
 **[Gameplay Video (MP4, 277 MB)](https://github.com/Chan10years/Lux3d-Hackathon/releases/download/v2026.11.24-lan-demo/yijie-suoyuan-xinbiao-gameplay.mp4)**
 
 **[Download the Windows LAN build](https://github.com/Chan10years/Lux3d-Hackathon/releases/tag/v2026.11.24-lan-demo)** · Extract the three volumes together, then run `Start-Game.cmd`.
